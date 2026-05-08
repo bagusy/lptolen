@@ -1,0 +1,23 @@
+# Local config overrides (jika dibuat)
+config.local.php
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# PHP
+vendor/
+composer.lock
+
+# Database lokal (kalau pakai SQLite)
+/data/
+*.sqlite
+*.sqlite-journal
+
+# Uploaded product images (file admin upload akan diawali p_)
+assets/uploads/p_*

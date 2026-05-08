@@ -1,0 +1,12 @@
+# Default doc
+DirectoryIndex index.php
+
+# Jangan biarkan listing direktori
+Options -Indexes
+
+# Cegah eksekusi PHP di folder upload
+<Directory "assets/uploads">
+  <FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+  </FilesMatch>
+</Directory>
