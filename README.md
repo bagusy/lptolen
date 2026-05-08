@@ -5,6 +5,32 @@ toko online eksternal (Shopee/Tokopedia/dll). Tidak ada pembelian langsung di
 sini. Admin panel hanya untuk mengelola konten landing page (produk + teks
 hero/footer).
 
+> **📖 Panduan lengkap (cara instalasi, deploy, kelola produk, dll) ada di [PANDUAN.md](PANDUAN.md)**
+
+## Fitur
+
+- ✅ Landing page responsif dengan hero, trust pills, grid produk, CTA, footer
+- ✅ Admin panel di `/manage` (login bcrypt + CSRF)
+- ✅ CRUD produk dengan upload gambar (validasi MIME + maks 5MB)
+- ✅ **Harga coret + badge diskon otomatis** (`-XX%`)
+- ✅ Pengaturan toko fleksibel: nama, deskripsi, hero copy, WhatsApp, footer
+- ✅ Multi-toko ready — duplicate folder + ganti pengaturan
+
+## Quick Start
+
+```bash
+# 1. Clone repo
+git clone https://github.com/bagusy/lptolen.git
+
+# 2. Salin ke web root (XAMPP/Laragon/cPanel)
+# 3. Import db.sql ke MySQL
+# 4. Sesuaikan config.php (DB credentials + BASE_URL)
+# 5. Buka http://localhost/lptolen/install.php sekali → HAPUS install.php
+# 6. Login admin: admin / admin123  →  segera ganti password
+```
+
+Detail lengkap → [PANDUAN.md](PANDUAN.md)
+
 ## Struktur
 
 ```
